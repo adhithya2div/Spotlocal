@@ -83,7 +83,7 @@ Institute of Science & Technology, NMV University, Chennai, India · December 20
 
 | Role | Name |
 | --- | --- |
-| Project submitted by | Adhithya K |
+| Project submitted by | Adhithya K and Shaik Eesub |
 | Project supervisor | Dr. S. Ilavarasan |
 | SCOFT ’26 poster authors | Shaik Eesub and Adhithya K |
 
