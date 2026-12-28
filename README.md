@@ -6,6 +6,9 @@ SpotLocal is an Android app for finding packaged goods in nearby stores. A shopp
 
 [Android APK](spotlocal.apk) · [Project report](Spotlocal_report.pdf) · [Presentation](Spotlocal.pdf) · [SCOFT ’26 poster](Spotlocal_SCOFT_POSTER.png)
 
+<img width="629" height="431" alt="Screenshot 2026-12-29 at 12 37 41 AM" src="https://github.com/user-attachments/assets/b3d84888-a210-4bbf-b22f-4a5bbbfd2d1a" />
+
+
 ## How it works
 
 Imagine you have an empty 400 g packet of chocolate cereal. You want the same variety and pack size today, but you don't know which shop carries it.
